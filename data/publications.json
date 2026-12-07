@@ -74,7 +74,7 @@
     "doi": "10.1016/j.knosys.2026.115750",
     "url": "https://doi.org/10.1016/j.knosys.2026.115750",
     "abstract": "In the evolving digital landscape, it is crucial to study the dynamics of cyberattacks and defences. This study uses an Evolutionary Game Theory (EGT) framework to investigate the evolutionary dynamics of attacks and defences in cyberspace. We develop a two-population asymmetric game between attacker and defender to capture the essential factors of costs, potential benefits, and the probability of successful defences. Through mathematical analysis and numerical simulations, we find that systems with high defence intensities (at least 80%) show stability with minimal attack frequencies (at most 10%), whereas low-defence environments (lower than 50%) show instability and are vulnerable to attacks. We simulate 100,000 randomly sampled games and observe three key results: (i) the defend and attack equilibrium remains stable in 39.8% of configurations; (ii) increasing the defence success rate from 0.2 to 0.8 reduces the frequency of successful attacks by nearly 50%; and (iii) in over 80% of sampled games the system converges to a stable boundary equilibrium, indicating robust evolutionary dynamics. We validate these outcomes using a public dataset of real-world cyber incidents (2004–2020). Our theoretical findings align with this historical data, demonstrating the interdisciplinary impact, such as fraud detection, risk management and cybersecurity decision-making. Our EGT framework uniquely captures co-evolving attacker-defender populations, achieves stable equilibrium outcomes, and demonstrates robustness through large-scale random game analysis and social welfare evaluation. Overall, our analysis suggests that adaptive cybersecurity strategies based on EGT can improve resource allocation, enhance system resilience, and reduce the overall risk of cyberattacks. By incorporating real-world data, this study demonstrates the applicability of EGT in addressing the evolving nature of cyber threats and the need for secure digital ecosystems through strategic planning and proactive defence measures.",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "referenced_works": [
       "https://openalex.org/W206848550",
       "https://openalex.org/W1966741850",
@@ -820,7 +820,7 @@
     "doi": "10.48550/arxiv.2501.08471",
     "url": "https://doi.org/10.48550/arxiv.2501.08471",
     "abstract": "Human Activity Recognition (HAR) has gained significant importance with the growing use of sensor-equipped devices and large datasets. This paper evaluates the performance of three categories of models : classical machine learning, deep learning architectures, and Restricted Boltzmann Machines (RBMs) using five key benchmark datasets of HAR (UCI-HAR, OPPORTUNITY, PAMAP2, WISDM, and Berkeley MHAD). We assess various models, including Decision Trees, Random Forests, Convolutional Neural Networks (CNN), and Deep Belief Networks (DBNs), using metrics such as accuracy, precision, recall, and F1-score for a comprehensive comparison. The results show that CNN models offer superior performance across all datasets, especially on the Berkeley MHAD. Classical models like Random Forest do well on smaller datasets but face challenges with larger, more complex data. RBM-based models also show notable potential, particularly for feature learning. This paper offers a detailed comparison to help researchers choose the most suitable model for HAR tasks.",
-    "cited_by_count": 24,
+    "cited_by_count": 25,
     "referenced_works": [
       "https://openalex.org/W134960717",
       "https://openalex.org/W1535736950",
@@ -1085,10 +1085,10 @@
       "Nataliya Balabanova",
       "Adeela Bashir",
       "Theodor Cimpeanu",
-      "da Fonseca, Henrique Correia",
+      "Henrique Correia da Fonseca",
       "Manh Hong Duong",
       "Elias Fernández Domingos",
-      "Fernandes, Antonio M.",
+      "Antonio M. Fernandes",
       "Marcus Krellner",
       "Ndidi Bianca Ogbo",
       "Simon T. Powers",
@@ -1844,7 +1844,7 @@
     "doi": "10.1109/access.2021.3087109",
     "url": "https://doi.org/10.1109/access.2021.3087109",
     "abstract": "Cyber Supply Chain (CSC) system is complex which involves different sub-systems performing various tasks. Security in supply chain is challenging due to the inherent vulnerabilities and threats from any part of the system which can be exploited at any point within the supply chain. This can cause a severe disruption on the overall business continuity. Therefore, it is paramount important to understand and predicate the threats so that organization can undertake necessary control measures for the supply chain security. Cyber Threat Intelligence (CTI) provides an intelligence analysis to discover unknown to known threats using various properties including threat actor skill and motivation, Tactics, Techniques, and Procedure (TT and P), and Indicator of Compromise (IoC). This paper aims to analyse and predicate threats to improve cyber supply chain security. We have applied Cyber Threat Intelligence (CTI) with Machine Learning (ML) techniques to analyse and predict the threats based on the CTI properties. That allows to identify the inherent CSC vulnerabilities so that appropriate control actions can be undertaken for the overall cybersecurity improvement. To demonstrate the applicability of our approach, CTI data is gathered and a number of ML algorithms, i.e., Logistic Regression (LG), Support Vector Machine (SVM), Random Forest (RF), and Decision Tree (DT), are used to develop predictive analytics using the Microsoft Malware Prediction dataset. The experiment considers attack and TTP as input parameters and vulnerabilities and Indicators of compromise (IoC) as output parameters. The results relating to the prediction reveal that Spyware/Ransomware and spear phishing are the most predictable threats in CSC. We have also recommended relevant controls to tackle these threats. We advocate using CTI data for the ML predicate model for the overall CSC cyber security improvement.",
-    "cited_by_count": 184,
+    "cited_by_count": 185,
     "referenced_works": [
       "https://openalex.org/W243298746",
       "https://openalex.org/W1977555035",
@@ -2091,7 +2091,7 @@
     "doi": "10.3390/s140202944",
     "url": "https://doi.org/10.3390/s140202944",
     "abstract": "Recent advancements in the Internet of Things (IoT) and the Web of Things (WoT) accompany a smart life where real world objects, including sensing devices, are interconnected with each other. The Web representation of smart objects empowers innovative applications and services for various domains. To accelerate this approach, Web of Objects (WoO) focuses on the implementation aspects of bringing the assorted real world objects to the Web applications. In this paper; we propose an emergency fire management system in the WoO infrastructure. Consequently, we integrate the formation and management of Virtual Objects (ViO) which are derived from real world physical objects and are virtually connected with each other into the semantic ontology model. The charm of using the semantic ontology is that it allows information reusability, extensibility and interoperability, which enable ViOs to uphold orchestration, federation, collaboration and harmonization. Our system is context aware, as it receives contextual environmental information from distributed sensors and detects emergency situations. To handle a fire emergency, we present a decision support tool for the emergency fire management team. The previous fire incident log is the basis of the decision support system. A log repository collects all the emergency fire incident logs from ViOs and stores them in a repository.",
-    "cited_by_count": 48,
+    "cited_by_count": 49,
     "referenced_works": [
       "https://openalex.org/W1505283180",
       "https://openalex.org/W1968773071",
@@ -2113,7 +2113,6 @@
       "https://openalex.org/W2137758658",
       "https://openalex.org/W2143779445",
       "https://openalex.org/W2148055611",
-      "https://openalex.org/W2553293070",
       "https://openalex.org/W3146105185",
       "https://openalex.org/W6947817073",
       "https://openalex.org/W7101031742"

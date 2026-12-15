@@ -101,7 +101,7 @@
     "doi": "10.1109/jiot.2017.2779106",
     "url": "https://doi.org/10.1109/jiot.2017.2779106",
     "abstract": "The admiration of social networks (SNs) and the advent of the Internet of Things (IoT) direct to a new research paradigm called Social IoT (SIoT), where real-world physical objects can form their own SN like the human SN. This effort leads to an immense possibility of unique applications for a smart cognitive society. However, it is still a challenge to explore these applications due to a lack of an adequate SIoT framework, where SIoT nodes can be controlled, managed, and monitored in realtime under a cognitive framework. Hence, in this paper, we propose a framework to create, manage, control, and monitor the SIoT objects intelligently and cognitively in real-time. In our proposed framework, we enable virtual representation of realworld objects known as virtual objects (VOs) and ensure their relationship semantically to compose new services by combining VOs and called composite VOs. Additionally, we identify special skills (e.g., expertise, and/or willingness to help others, etc.) as abstract objects. We also enable real-time interaction by using stream processing techniques. We also evaluated the performance of VO selection to understand the resource consumption and latency during the process.",
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "referenced_works": [
       "https://openalex.org/W38708963",
       "https://openalex.org/W1574222638",
@@ -378,6 +378,7 @@
       "https://openalex.org/W2596636257",
       "https://openalex.org/W2610340352",
       "https://openalex.org/W2611729195",
+      "https://openalex.org/W2617888406",
       "https://openalex.org/W2752682696",
       "https://openalex.org/W2754252684",
       "https://openalex.org/W2766531662",
@@ -394,7 +395,6 @@
       "https://openalex.org/W4240429321",
       "https://openalex.org/W4298768441",
       "https://openalex.org/W6987341976",
-      "https://openalex.org/W7217262732",
       "https://openalex.org/W7218286060"
     ],
     "themes": [

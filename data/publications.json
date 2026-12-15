@@ -120,7 +120,6 @@
       "https://openalex.org/W2899705102",
       "https://openalex.org/W2907907364",
       "https://openalex.org/W2935625550",
-      "https://openalex.org/W2942566838",
       "https://openalex.org/W2947644262",
       "https://openalex.org/W2954917341",
       "https://openalex.org/W2957798569",
@@ -820,7 +819,7 @@
     "doi": "10.48550/arxiv.2501.08471",
     "url": "https://doi.org/10.48550/arxiv.2501.08471",
     "abstract": "Human Activity Recognition (HAR) has gained significant importance with the growing use of sensor-equipped devices and large datasets. This paper evaluates the performance of three categories of models : classical machine learning, deep learning architectures, and Restricted Boltzmann Machines (RBMs) using five key benchmark datasets of HAR (UCI-HAR, OPPORTUNITY, PAMAP2, WISDM, and Berkeley MHAD). We assess various models, including Decision Trees, Random Forests, Convolutional Neural Networks (CNN), and Deep Belief Networks (DBNs), using metrics such as accuracy, precision, recall, and F1-score for a comprehensive comparison. The results show that CNN models offer superior performance across all datasets, especially on the Berkeley MHAD. Classical models like Random Forest do well on smaller datasets but face challenges with larger, more complex data. RBM-based models also show notable potential, particularly for feature learning. This paper offers a detailed comparison to help researchers choose the most suitable model for HAR tasks.",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "referenced_works": [
       "https://openalex.org/W134960717",
       "https://openalex.org/W1535736950",
@@ -1057,9 +1056,9 @@
       "https://openalex.org/W4393928644",
       "https://openalex.org/W4395025948",
       "https://openalex.org/W4401820448",
-      "https://openalex.org/W4406975817",
       "https://openalex.org/W4407806359",
       "https://openalex.org/W4408287635",
+      "https://openalex.org/W4411012657",
       "https://openalex.org/W4412438655",
       "https://openalex.org/W4414829248",
       "https://openalex.org/W4416033221",
@@ -1102,7 +1101,7 @@
     "doi": "10.48550/arxiv.2504.08640",
     "url": "https://doi.org/10.48550/arxiv.2504.08640",
     "abstract": "There is general agreement that fostering trust and cooperation within the AI development ecosystem is essential to promote the adoption of trustworthy AI systems. By embedding Large Language Model (LLM) agents within an evolutionary game-theoretic framework, this paper investigates the complex interplay between AI developers, regulators and users, modelling their strategic choices under different regulatory scenarios. Evolutionary game theory (EGT) is used to quantitatively model the dilemmas faced by each actor, and LLMs provide additional degrees of complexity and nuances and enable repeated games and incorporation of personality traits. Our research identifies emerging behaviours of strategic AI agents, which tend to adopt more \"pessimistic\" (not trusting and defective) stances than pure game-theoretic agents. We observe that, in case of full trust by users, incentives are effective to promote effective regulation; however, conditional trust may deteriorate the \"social pact\". Establishing a virtuous feedback between users' trust and regulators' reputation thus appears to be key to nudge developers towards creating safe AI. However, the level at which this trust emerges may depend on the specific LLM used for testing. Our results thus provide guidance for AI regulation systems, and help predict the outcome of strategic LLM agents, should they be used to aid regulation itself.",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "referenced_works": [
       "https://openalex.org/W1012910110",
       "https://openalex.org/W1985604307",
@@ -1125,7 +1124,7 @@
       "https://openalex.org/W3132838514",
       "https://openalex.org/W3146032046",
       "https://openalex.org/W3160920566",
-      "https://openalex.org/W4306174532",
+      "https://openalex.org/W4293566417",
       "https://openalex.org/W4319299406",
       "https://openalex.org/W4362515116",
       "https://openalex.org/W4362583878",
@@ -1150,10 +1149,10 @@
       "https://openalex.org/W4405033318",
       "https://openalex.org/W4406388467",
       "https://openalex.org/W4406461044",
-      "https://openalex.org/W4406975817",
       "https://openalex.org/W4407759301",
       "https://openalex.org/W4407806359",
       "https://openalex.org/W4410553894",
+      "https://openalex.org/W4411012657",
       "https://openalex.org/W4411638692",
       "https://openalex.org/W4412438655",
       "https://openalex.org/W4415335345",
@@ -1496,12 +1495,12 @@
       "https://openalex.org/W4403527989",
       "https://openalex.org/W4407689018",
       "https://openalex.org/W4408155480",
+      "https://openalex.org/W4408832927",
       "https://openalex.org/W4409318004",
       "https://openalex.org/W4409348659",
       "https://openalex.org/W4413811448",
       "https://openalex.org/W4414338956",
       "https://openalex.org/W4414682060",
-      "https://openalex.org/W7119051477",
       "https://openalex.org/W7133205794"
     ],
     "themes": [
@@ -1572,7 +1571,7 @@
     "doi": "10.1007/s43926-023-00043-4",
     "url": "https://doi.org/10.1007/s43926-023-00043-4",
     "abstract": "Heart failure and heart disease prediction in real-time is a highly significant necessity for the patients living under the observation of Internet of Things-based Ambient Assisted Living systems because cardiovascular diseases are the most common fatal chronic diseases. Most of the solutions regarding heart disease prediction in the Internet of Things-based medical systems are relying on server-based predictive analysis which can appear to be complex for generating real-time prediction notifications and unreliable in case of any network interruption occurrences. The suggested edge-based solution for the prediction of heart disease from collected sensor data in real-time using a proposed lightweight deep learning technique called Oversampled Quinary Feed Forward Network (OQFFN) provides a less complex framework and more reliable notification system in case of network failure for the disease prediction which also reduces the need of forwarding all the data to the server resulting in reduced network bottleneck.",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "referenced_works": [
       "https://openalex.org/W2696510152",
       "https://openalex.org/W2737699902",
@@ -1844,7 +1843,7 @@
     "doi": "10.1109/access.2021.3087109",
     "url": "https://doi.org/10.1109/access.2021.3087109",
     "abstract": "Cyber Supply Chain (CSC) system is complex which involves different sub-systems performing various tasks. Security in supply chain is challenging due to the inherent vulnerabilities and threats from any part of the system which can be exploited at any point within the supply chain. This can cause a severe disruption on the overall business continuity. Therefore, it is paramount important to understand and predicate the threats so that organization can undertake necessary control measures for the supply chain security. Cyber Threat Intelligence (CTI) provides an intelligence analysis to discover unknown to known threats using various properties including threat actor skill and motivation, Tactics, Techniques, and Procedure (TT and P), and Indicator of Compromise (IoC). This paper aims to analyse and predicate threats to improve cyber supply chain security. We have applied Cyber Threat Intelligence (CTI) with Machine Learning (ML) techniques to analyse and predict the threats based on the CTI properties. That allows to identify the inherent CSC vulnerabilities so that appropriate control actions can be undertaken for the overall cybersecurity improvement. To demonstrate the applicability of our approach, CTI data is gathered and a number of ML algorithms, i.e., Logistic Regression (LG), Support Vector Machine (SVM), Random Forest (RF), and Decision Tree (DT), are used to develop predictive analytics using the Microsoft Malware Prediction dataset. The experiment considers attack and TTP as input parameters and vulnerabilities and Indicators of compromise (IoC) as output parameters. The results relating to the prediction reveal that Spyware/Ransomware and spear phishing are the most predictable threats in CSC. We have also recommended relevant controls to tackle these threats. We advocate using CTI data for the ML predicate model for the overall CSC cyber security improvement.",
-    "cited_by_count": 185,
+    "cited_by_count": 187,
     "referenced_works": [
       "https://openalex.org/W243298746",
       "https://openalex.org/W1977555035",
@@ -1970,7 +1969,7 @@
     "doi": "10.1016/j.websem.2016.07.001",
     "url": "https://doi.org/10.1016/j.websem.2016.07.001",
     "abstract": "",
-    "cited_by_count": 54,
+    "cited_by_count": 55,
     "referenced_works": [
       "https://openalex.org/W10089010",
       "https://openalex.org/W75653966",
@@ -2020,7 +2019,6 @@
       "https://openalex.org/W2296760620",
       "https://openalex.org/W2952742250",
       "https://openalex.org/W3172673645",
-      "https://openalex.org/W4251395929",
       "https://openalex.org/W7099636620",
       "https://openalex.org/W7099908058",
       "https://openalex.org/W7216645308"
@@ -2091,7 +2089,7 @@
     "doi": "10.3390/s140202944",
     "url": "https://doi.org/10.3390/s140202944",
     "abstract": "Recent advancements in the Internet of Things (IoT) and the Web of Things (WoT) accompany a smart life where real world objects, including sensing devices, are interconnected with each other. The Web representation of smart objects empowers innovative applications and services for various domains. To accelerate this approach, Web of Objects (WoO) focuses on the implementation aspects of bringing the assorted real world objects to the Web applications. In this paper; we propose an emergency fire management system in the WoO infrastructure. Consequently, we integrate the formation and management of Virtual Objects (ViO) which are derived from real world physical objects and are virtually connected with each other into the semantic ontology model. The charm of using the semantic ontology is that it allows information reusability, extensibility and interoperability, which enable ViOs to uphold orchestration, federation, collaboration and harmonization. Our system is context aware, as it receives contextual environmental information from distributed sensors and detects emergency situations. To handle a fire emergency, we present a decision support tool for the emergency fire management team. The previous fire incident log is the basis of the decision support system. A log repository collects all the emergency fire incident logs from ViOs and stores them in a repository.",
-    "cited_by_count": 49,
+    "cited_by_count": 50,
     "referenced_works": [
       "https://openalex.org/W1505283180",
       "https://openalex.org/W1968773071",
@@ -2209,6 +2207,7 @@
       "https://openalex.org/W1518389375",
       "https://openalex.org/W1655431917",
       "https://openalex.org/W1936269000",
+      "https://openalex.org/W1966867318",
       "https://openalex.org/W1996203729",
       "https://openalex.org/W2067591535",
       "https://openalex.org/W2161624011",
@@ -2216,8 +2215,7 @@
       "https://openalex.org/W2283584307",
       "https://openalex.org/W4205358955",
       "https://openalex.org/W4205582996",
-      "https://openalex.org/W4233762780",
-      "https://openalex.org/W4241123552"
+      "https://openalex.org/W4233762780"
     ],
     "themes": [
       "Network Traffic and Congestion Control",

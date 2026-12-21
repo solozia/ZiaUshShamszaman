@@ -1,10 +1,10 @@
 {
-  "last_updated_utc": "2026-12-15T01:09:51+00:00",
+  "last_updated_utc": "2026-12-21T14:44:45+00:00",
   "source": "OpenAlex + preserved curated records",
   "openalex_author_id": "A5000695312",
   "openalex_author_name": "Zia Ush Shamszaman",
-  "openalex_works_seen": 37,
+  "openalex_works_seen": 39,
   "publication_records": 40,
-  "pending_review": 6,
+  "pending_review": 8,
   "automatic_new_records": false
 }
